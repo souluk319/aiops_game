@@ -2,6 +2,18 @@
 
 놀이동산, 키친, 인체 세 게임이 같은 11단계 운영 시나리오를 각자 세계관 오브젝트로 실행하는 웹 아케이드 프로젝트.
 
+## v2 Production Reboot
+
+현재 루트 앱은 v1 프로토타입이다. 다음 고품질 제작은 `versions/v2-rtx4070ti-reboot/`의 산출물을 먼저 읽고, 새 폴더 `apps/aiops-arcade-v2/`에서 시작한다.
+
+v2 원칙:
+
+- 기존 Canvas 도형 조립 방식 폐기
+- RTX 4070 Ti 환경에서 에셋 제작 루프 우선
+- Phaser 3/TypeScript/atlas 기반 엔진 권장
+- `Immune Ops`를 폰게임급으로 먼저 완성한 뒤 `Park Rescue`, `Kitchen Rush` 확장
+- OCP/AIOps 11단계는 유지하되 플레이 중 기술명사는 숨김
+
 ## Play
 
 ```bash
