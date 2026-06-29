@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#d9fbff"/>
+      <stop offset=".55" stop-color="#f3fbff"/>
+      <stop offset="1" stop-color="#eaf7ec"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#ffd7df" stop-opacity=".82"/>
+      <stop offset=".55" stop-color="#ff9fb8" stop-opacity=".62"/>
+      <stop offset="1" stop-color="#ffc9a7" stop-opacity=".76"/>
+    </linearGradient>
+    <linearGradient id="artery" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#ff5f7d"/>
+      <stop offset=".55" stop-color="#ff7a91"/>
+      <stop offset="1" stop-color="#ffb1bf"/>
+    </linearGradient>
+    <linearGradient id="vein" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#41c9ff"/>
+      <stop offset=".55" stop-color="#48e0df"/>
+      <stop offset="1" stop-color="#9bf5ff"/>
+    </linearGradient>
+    <radialGradient id="shine" cx=".32" cy=".22" r=".74">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".85"/>
+      <stop offset=".44" stop-color="#ffffff" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#347184" flood-opacity=".22"/>
+    </filter>
+    <filter id="organShadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#5c5574" flood-opacity=".24"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="760" fill="url(#bg)"/>
+  <circle cx="158" cy="118" r="92" fill="#a8f0ff" opacity=".34"/>
+  <circle cx="1055" cy="638" r="128" fill="#d9ffd8" opacity=".42"/>
+  <circle cx="1020" cy="116" r="68" fill="#fff0b8" opacity=".48"/>
+  <circle cx="180" cy="646" r="116" fill="#ffd8e9" opacity=".38"/>
+
+  <g opacity=".18" fill="none" stroke="#36a9c7" stroke-width="2">
+    <path d="M90 374 C220 260 280 230 408 284"/>
+    <path d="M1085 320 C940 245 842 242 750 292"/>
+    <path d="M260 696 C358 618 444 602 545 650"/>
+    <path d="M918 690 C820 612 746 606 646 654"/>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <ellipse cx="600" cy="102" rx="66" ry="76" fill="#ffd1dc" opacity=".84"/>
+    <path d="M486 170
+      C404 242 382 444 432 579
+      C475 696 535 718 600 718
+      C665 718 725 696 768 579
+      C818 444 796 242 714 170
+      C684 146 516 146 486 170Z" fill="url(#body)" stroke="#ffffff" stroke-opacity=".72" stroke-width="6"/>
+    <rect x="556" y="150" width="88" height="42" rx="21" fill="#ffd5dd" opacity=".76"/>
+    <path d="M600 178 L600 670" stroke="#fff7fb" stroke-width="5" opacity=".45" stroke-linecap="round"/>
+  </g>
+
+  <g fill="none" stroke="#ffffff" stroke-linecap="round" opacity=".35">
+    <path d="M490 226 C548 198 652 198 710 226" stroke-width="5"/>
+    <path d="M476 260 C546 226 654 226 724 260" stroke-width="4"/>
+    <path d="M468 296 C546 264 654 264 732 296" stroke-width="4"/>
+    <path d="M462 334 C544 304 656 304 738 334" stroke-width="3"/>
+    <path d="M540 638 C562 616 638 616 660 638" stroke-width="5"/>
+    <path d="M520 668 C558 646 642 646 680 668" stroke-width="4"/>
+  </g>
+
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M602 330 C602 270 601 212 598 154" stroke="#7d1f33" stroke-width="35" opacity=".22"/>
+    <path d="M602 330 C602 270 601 212 598 154" stroke="url(#artery)" stroke-width="22"/>
+    <path d="M602 330 C552 278 506 238 466 210" stroke="#236b9a" stroke-width="31" opacity=".2"/>
+    <path d="M602 330 C552 278 506 238 466 210" stroke="url(#vein)" stroke-width="18"/>
+    <path d="M602 330 C660 278 716 238 754 214" stroke="#7d1f33" stroke-width="31" opacity=".2"/>
+    <path d="M602 330 C660 278 716 238 754 214" stroke="url(#artery)" stroke-width="18"/>
+    <path d="M602 340 C568 392 518 430 455 448" stroke="#7d1f33" stroke-width="30" opacity=".2"/>
+    <path d="M602 340 C568 392 518 430 455 448" stroke="url(#artery)" stroke-width="17"/>
+    <path d="M604 344 C612 430 604 522 594 622" stroke="#7d1f33" stroke-width="34" opacity=".2"/>
+    <path d="M604 344 C612 430 604 522 594 622" stroke="url(#artery)" stroke-width="20"/>
+    <path d="M600 350 C552 420 496 484 456 585" stroke="#236b9a" stroke-width="30" opacity=".2"/>
+    <path d="M600 350 C552 420 496 484 456 585" stroke="url(#vein)" stroke-width="17"/>
+    <path d="M604 350 C666 420 720 486 746 585" stroke="#236b9a" stroke-width="30" opacity=".2"/>
+    <path d="M604 350 C666 420 720 486 746 585" stroke="url(#vein)" stroke-width="17"/>
+  </g>
+
+  <g filter="url(#organShadow)">
+    <g>
+      <ellipse cx="548" cy="252" rx="62" ry="92" transform="rotate(-8 548 252)" fill="#7fe0f3"/>
+      <ellipse cx="655" cy="252" rx="62" ry="92" transform="rotate(8 655 252)" fill="#7fe0f3"/>
+      <path d="M600 172 L600 284 M600 226 C580 260 560 284 540 306 M600 226 C620 260 642 284 664 306" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+      <path d="M506 220 C530 260 548 298 558 330" fill="none" stroke="#ffffff" stroke-width="3" opacity=".35"/>
+      <path d="M696 220 C672 260 654 298 644 330" fill="none" stroke="#ffffff" stroke-width="3" opacity=".35"/>
+    </g>
+
+    <g transform="translate(600 330)">
+      <path d="M-24 -42 C22 -58 62 -22 58 26 C54 72 -6 86 -48 54 C-88 22 -76 -28 -24 -42Z" fill="#ff4569"/>
+      <path d="M-18 -18 C2 -34 24 -30 38 -12 M-28 22 C-6 40 24 38 42 18" stroke="#ffd0da" stroke-width="5" stroke-linecap="round" fill="none" opacity=".82"/>
+      <ellipse cx="-18" cy="2" rx="24" ry="16" fill="url(#shine)" opacity=".36"/>
+    </g>
+
+    <path d="M430 396 C486 370 572 378 628 400 C620 454 560 482 488 474 C438 468 414 434 430 396Z" fill="#8a62e8"/>
+    <path d="M504 388 C526 420 518 450 492 468" fill="none" stroke="#ffffff" stroke-width="4" opacity=".28" stroke-linecap="round"/>
+
+    <path d="M666 346 C714 372 724 454 686 500 C640 484 630 420 660 386 C655 368 654 354 666 346Z" fill="#ffd55c"/>
+    <path d="M675 384 C694 424 686 464 656 484" fill="none" stroke="#fff8c8" stroke-width="4" opacity=".5" stroke-linecap="round"/>
+
+    <g fill="none" stroke="#ff9ec1" stroke-width="21" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M520 526 C590 512 690 516 680 540 C670 566 520 548 518 574 C516 600 704 574 692 606 C678 642 520 606 534 638"/>
+    </g>
+    <g fill="none" stroke="#ffe0eb" stroke-width="6" stroke-linecap="round" opacity=".38">
+      <path d="M530 526 C595 518 676 520 670 538"/>
+      <path d="M532 574 C598 582 676 574 682 604"/>
+    </g>
+
+    <ellipse cx="482" cy="474" rx="30" ry="50" transform="rotate(-18 482 474)" fill="#43cdf7"/>
+    <ellipse cx="722" cy="474" rx="30" ry="50" transform="rotate(18 722 474)" fill="#43cdf7"/>
+    <path d="M482 496 C468 524 460 552 456 585 M722 496 C736 524 744 552 746 585" stroke="#43cdf7" stroke-width="7" fill="none" stroke-linecap="round" opacity=".72"/>
+
+    <rect x="380" y="594" width="104" height="34" rx="17" fill="#5cff9c"/>
+    <rect x="716" y="594" width="104" height="34" rx="17" fill="#5cff9c"/>
+    <path d="M404 611 L458 611 M742 611 L796 611" stroke="#21996a" stroke-width="7" stroke-linecap="round" opacity=".48"/>
+  </g>
+
+  <g>
+    <path d="M500 318 C540 342 664 342 734 322 M720 603 C750 584 770 574 790 552" stroke="#a88bff" stroke-width="5" opacity=".36" fill="none" stroke-linecap="round"/>
+    <circle cx="500" cy="318" r="15" fill="#a88bff"/>
+    <circle cx="466" cy="352" r="15" fill="#a88bff"/>
+    <circle cx="734" cy="322" r="15" fill="#a88bff"/>
+    <circle cx="720" cy="603" r="15" fill="#a88bff"/>
+    <circle cx="762" cy="574" r="15" fill="#a88bff"/>
+    <ellipse cx="600" cy="242" rx="30" ry="22" fill="#b29bff"/>
+  </g>
+
+  <g opacity=".35" fill="#ffffff">
+    <ellipse cx="520" cy="196" rx="34" ry="10"/>
+    <ellipse cx="682" cy="394" rx="28" ry="12"/>
+    <ellipse cx="572" cy="520" rx="54" ry="8"/>
+  </g>
+</svg>
