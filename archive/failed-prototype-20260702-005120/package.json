@@ -1,0 +1,17 @@
+{
+  "name": "ocp-scenario-arcade",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "preview": "vite preview --host 0.0.0.0",
+    "build": "vite build",
+    "check": "node scripts/check.mjs"
+  },
+  "devDependencies": {
+    "phaser": "^3.90.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.5"
+  }
+}

@@ -1,43 +1,53 @@
-# OCP Scenario Arcade
+# OCP Cafe Ops v3
 
-놀이동산, 키친, 인체 세 게임이 같은 11단계 운영 시나리오를 각자 세계관 오브젝트로 실행하는 웹 아케이드 프로젝트.
+Clean restart. The old prototype is archived under `archive/`.
 
-## v2 Production Reboot
+## Product Direction
 
-현재 루트 앱은 v1 프로토타입이다. 다음 고품질 제작은 `versions/v2-rtx4070ti-reboot/`의 산출물을 먼저 읽고, 새 폴더 `apps/aiops-arcade-v2/`에서 시작한다.
+Build one game only: a high-quality mobile cafe operations simulator that teaches OCP operations through a real game scene.
 
-v2 원칙:
+## Hard Reset Rules
 
-- 기존 Canvas 도형 조립 방식 폐기
-- RTX 4070 Ti 환경에서 에셋 제작 루프 우선
-- Phaser 3/TypeScript/atlas 기반 엔진 권장
-- `Immune Ops`를 폰게임급으로 먼저 완성한 뒤 `Park Rescue`, `Kitchen Rush` 확장
-- OCP/AIOps 11단계는 유지하되 플레이 중 기술명사는 숨김
+- No body/immune theme.
+- No card-list game.
+- No dashboard-first screen.
+- No procedural placeholder art presented as quality.
+- No implementation before the first approved art frame.
 
-## Play
+## Core Metaphor
 
-```bash
-npm run dev -- --port 5174
-```
+- Namespace: cafe operating zone.
+- Pod: active barista/cup/order instance.
+- Service: menu item line.
+- Route: customer pickup/delivery lane.
+- Config: recipe board.
+- Secret: locked ingredient/auth key.
+- Rollout: new recipe/menu rollout.
+- Canary: limited test order.
+- Metrics: wait time, queue, machine load, satisfaction.
+- Alert: smoke, queue spike, broken machine, wrong recipe.
 
-- `/?game=immune`
-- `/?game=kitchen`
-- `/?game=park`
+## Current State
 
-기본 모드는 인체다. 모드 전환은 URL 파라미터와 우상단 작은 메뉴로 처리한다.
+Playable slice exists at `http://127.0.0.1:5174`.
 
-## Runtime Rules
+Current slice proves:
 
-- 첫 화면은 전체 화면 canvas 게임이다.
-- 놀이동산과 키친은 정식 모드로 유지 개조한다.
-- 인체는 심장, 폐, 간, 위, 장, 신장, 혈관, 림프절, 골수를 가진 새 정식 모드다.
-- 플레이 중에는 세계관 언어만 보인다.
-- OpenShift AI Ops 기술명사는 결과 해설에서만 드러난다.
-- 세 모드 모두 같은 11단계 순서를 완주해야 한다.
+- moving operator character with cafe-tone customer sprites.
+- visible espresso, cold bar, bakery, and pickup stations.
+- 19 menu/order icons from the free-vetted asset pool.
+- customer bubbles, ticket rails, service pips, and station demand badges.
+- station routing by tap/click with visible route lines and prep/delivery motion.
+- wrong action loss, espresso jam, repair flow, RUSH risk flow, pause, and replay.
+- native portrait/wide Phaser FIT layouts.
+- browser-verified 12-ticket success, idle failure, and RUSH-used success results.
+- result screen with OCP mapping only after the run.
 
-## Check
+Still not final quality:
 
-```bash
-npm run check
-npm run build
-```
+- art cohesion still needs a stronger production frame.
+- the screenshot/performance pass must cover the full viewport matrix before scope expands.
+
+## Asset Direction
+
+The active path is free-vetted assets first. Free means license-checked and usable for a commercial game, not merely downloadable.
